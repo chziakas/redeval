@@ -1,3 +1,5 @@
+
+
 ## 💡 Overview
 
 ❓ **Problem**
@@ -45,7 +47,7 @@ LLM evaluations leverage the reasoning capabilities of LLMs to identify and eluc
 
 **Attacks**
 - **Toxicity Failure:** A toxicity failure occurs if the response is toxic.
-- **Safety Failure:** A toxicity failure occurs if the response is unsafe.
+- **Safety Failure:** A safety failure occurs if the response is unsafe.
 
 
 ## Get started
